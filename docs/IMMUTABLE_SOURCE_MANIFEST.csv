@@ -1,0 +1,13 @@
+source_id,source_artifact,source_version_or_snapshot,sha256_or_identifier,local_copy,redistribution_status
+SRC-SPOTIFY-CSV,songs_normalize.csv,public mirror retrieved 2026-12-09,5f89ff47f4151594454dacc933258f6e054b8376cca48a354b5618fff23ae1bd,no; source CSV not currently bundled,instructor approval to redistribute for class project reported 2026-12-10; add an attributed frozen input before claiming a self-contained rebuild
+SRC-SPOTIFY-NB,spotify-data-visualization.ipynb,local project notebook,4531e570da895f20d1b6e3d018833df2b787b9c1f91aff069f445c1e4efcb2e1,yes,notebook retained; verify attribution/license conditions before redistribution
+SRC-GRAMMY-SLOTS,aoty_category_slots.csv,project nomination-slot schedule through 2025,5e4fc50b69f617fc9d1df28df0943323af14c342adfcf373e45e57f3029efe10,yes,derived schedule; verify against official annual records
+SRC-GRAMMY-WINNERS,aoty_ceremony_winners.csv,project winner extract through 2026; 2026 row retained for context,cfa67cddf41ff639a5ca35fc248219551b58aefc1bf2b4eed88cc80a490717a8,yes,source-linked extract
+SRC-GRAMMY-NOMINATIONS,aoty_rap_nominations.csv,project nomination coding through 2025,b6b18ecfede5c6dba40a3ac794d1607e567f9982192cc01fd1c892a6f2c03fab,yes,project-authored genre classifications; source-linked
+SRC-AOTY,aoty_critic_chart_leaders.csv,snapshot described as checked 2026-12-06,bd614306c24f8e679bdbec1137e8c8139c30c23cb26b91390f9667d4b14a775d,yes,source-linked extract; ranking pages can change
+SRC-MARIST,opinion_context.csv,project transcription,82b7702719d48331e9c7a6d042feeafa8217893c0fdf060bc597bbbd958234e8,yes,summary values; compare with original poll source
+SRC-YOUGOV-2023,opinion_genre_responses.csv,2023 poll values transcribed into project,3e0b18dd20cf1c77034974b6b028376a4db091c71a4a9153e8e9f226f7953793,yes,rounded public estimates; original PDF linked
+SRC-YOUGOV-SUBGROUPS,opinion_subgroups.csv,2023 poll subgroup values,0769de02ac9b02f1926cb477688732637bc76a17d43926ef22f8787e7b91ceab,yes,rounded estimates; subgroup sizes shown
+SRC-BATTLE-POLLS,beef_poll.csv,2024 two poll snapshots,588346a5902179cc5153e455d3d26faf96cdfd6913913ed9c21fdebdd4a5e6c6,yes,source-linked estimate extract
+SRC-BATTLE-TIMELINE,beef_timeline.csv,selected 2024 official release dates,6c0af480f7c0ce3a11b368443c13fa2bc44fbebe71c23073e0392d7dac7754e5,yes,selected dates; source articles linked
+SRC-SUPERBOWL,super_bowl_reach.csv,2025 event audience figure used in site,7f4dbea30cf14ceb95afcbb148fd8869226fbf70ff65cfdce331c6c48d6ec22c,yes,verify underlying audience measurement source before final submission

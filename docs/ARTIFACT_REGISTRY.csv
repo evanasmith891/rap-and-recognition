@@ -1,0 +1,16 @@
+artifact_id,version,status,depends_on,owner,use,location
+RR-KS-01,0.5-draft,working,RR-SIM-01,Evan Smith (student editor),Overall project and claim publication decision,README.md
+RR-ENV-01,0.1-draft,documented,RR-SPOTIFY-BUILD-01,Evan Smith (student editor),Runtime and dependency record,docs/ENVIRONMENT.md
+RR-SITE-01,0.5-draft,working,RR-DATA-01;RR-EVID-01;RR-SIM-01,Evan Smith (student editor),Reader-facing narrative, visuals, and scenario interface,index.html;app.js;styles.css
+RR-DATA-01,0.4-draft,working,RR-SRC-01,Evan Smith (student editor),Curated project data extracts,data/
+RR-SPOTIFY-BUILD-01,0.1-draft,working,RR-SRC-01,Evan Smith (student editor),Rebuild Spotify-derived CSV summaries,scripts/build_spotify_summaries.py
+RR-VALIDATION-01,0.1-draft,planned,RR-DATA-01;RR-SIM-01,Evan Smith (student editor),Check package counts, joins and bounded invariants,scripts/validate_project_data.py
+RR-SIM-01,0.1-draft,implemented-needs student review,RR-DATA-01;RR-SRC-01,Evan Smith (student editor),Explore hypothetical rap representation and Grammy selection odds across the documented 1990–2025 slot schedule,index.html;app.js;docs/SIMULATION_MODEL.md
+RR-SRC-01,0.2-draft,partially verified,Public sources and local notebook,Evan Smith (student editor),Input provenance and reuse terms,docs/PROVENANCE_REGISTER.csv;docs/IMMUTABLE_SOURCE_MANIFEST.csv
+RR-SEM-01,0.2-draft,draft,RR-DATA-01,Evan Smith (student editor),Definitions and alternate relational representation,docs/DATA_DICTIONARY.csv;docs/ONTOLOGY_AND_RELATIONAL_SCHEMA.md
+RR-EVID-01,0.2-draft,draft,RR-DATA-01;RR-SRC-01,Evan Smith (student editor),Claim-to-evidence trace,docs/EVIDENCE_LEDGER.csv
+RR-REASON-01,0.1-draft,draft,RR-EVID-01,Evan Smith (student editor),Methods, baseline, uncertainty and failure limits,docs/REASONING_AND_LIMITS.md
+RR-RESP-01,0.1-draft,draft,RR-EVID-01,Evan Smith (student editor),Editorial decision, monitoring and correction plan,docs/DECISION_AND_RESPONSIBILITY.md;docs/PUBLISHING_AND_FEEDBACK.md
+RR-AI-01,0.1-draft,needs student completion,RR-KS-01;RR-SEM-01,Evan Smith (student editor),AI assistance, bounded use and personal verification,docs/AI_ASSISTANCE_PACKAGE.md;docs/AI_ASSISTANCE_LOG.md
+RR-WRITING-01,0.1-draft,outline,RR-KS-01;RR-EVID-01;RR-REASON-01,Evan Smith (student editor),Written defense and five-minute video structure,docs/WRITTEN_DEFENSE_OUTLINE.md
+RR-OPEN-01,0.2-draft,student actions remain,Assignment and license details,Evan Smith (student editor),Resolve external decisions and personal facts,OPEN_ITEMS.md

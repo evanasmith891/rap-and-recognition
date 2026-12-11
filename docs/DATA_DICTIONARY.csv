@@ -1,0 +1,52 @@
+dataset,field,unit_or_type,identity_key,time_semantics,definition_or_transformation,limitations
+aoty_rap_nominations.csv,ceremony_year,integer,year,Grammy ceremony year,Year of award event; not album release year,Eligibility periods may cross calendar year
+aoty_rap_nominations.csv,album,string,project-authored album title,release identity as listed,Nominee title,Title normalization not supplied
+aoty_rap_nominations.csv,artist,string,project-authored artist credit,credit identity,Primary artist credit,Collaborations are not normalized
+aoty_rap_nominations.csv,rap_led_coding,yes/no,nomination row,project coding version,Whether project codes album as rap-led,Genre boundaries are interpretive and not Grammy labels
+aoty_rap_nominations.csv,aoty_winner,yes/no,nomination row,ceremony year,Whether nominee won AOTY,Join to winner table by ceremony_year and album/artist where available
+aoty_category_slots.csv,ceremony_year,integer,year,Grammy ceremony year,Nomination-slot schedule for ceremonies 1990 through 2025; 2026 nominations excluded,Slot schedule is project-reconstructed and must be checked against official records
+aoty_category_slots.csv,aoty_nomination_slots,count,ceremony year,Grammy ceremony year,Available Album of the Year nomination positions,Not count of eligible albums
+aoty_ceremony_winners.csv,ceremony_year,integer,year,Grammy ceremony year,Year of AOTY award,No release-year implication
+aoty_ceremony_winners.csv,album,string,winner album title,award record,Album title recorded by project,Title punctuation may vary from source
+aoty_ceremony_winners.csv,artist,string,winner artist credit,award record,Artist credit recorded by project,Artist normalization not supplied
+aoty_critic_chart_leaders.csv,release_year,integer,year,Album release year,One highest-rated leader of AOTY critic-rating chart per year,1990–2025 only; not award eligibility year
+aoty_critic_chart_leaders.csv,critic_score,points 0–100,release year,Source snapshot,AOTY displayed critic-review aggregate score; chart ordering separately uses a weighted rank that adjusts for review count,Exact platform formula is not documented in this project; aggregate and chart ordering are distinct; values can change
+aoty_critic_chart_leaders.csv,critic_reviews,count,release year,Source snapshot,Number of critic reviews shown on source page,Review count and covered publications vary by year; not year-end list count
+aoty_critic_chart_leaders.csv,primary_style,string,release year,Project coding,Descriptive style label,Not a formal or mutually exclusive genre ontology
+aoty_critic_chart_leaders.csv,rap_hiphop_led,yes/no,release year,Project coding version,Whether chart leader is coded rap/hip-hop-led,Genre-blending decisions are subjective
+aoty_critic_chart_leaders.csv,chart_url,URL,release-year row,Snapshot URL,Link to the relevant year chart,Current page may no longer match stored snapshot
+aoty_critic_chart_leaders.csv,genre_group,string,release-year row,Derived in app.js from primary_style and rap_hiphop_led,Project-authored broad grouping used for leader counts and mean critic scores,Not an official taxonomy; applies only to the selected annual chart leaders
+index.html,genre_rate_summary,counts and ratios,ceremony year 1990–2025,Derived in app.js from slots plus rap nominations and wins,Rap-coded and all-other nomination-slot shares plus wins divided by nominee slots,Other styles remain pooled; not per-eligible-album nomination probability
+spotify_yearly.csv,year,integer,year,Source release-year field,Filtered 2000–2019,Dataset includes some years outside window
+spotify_yearly.csv,top_hits_rows,count,year,Source release-year field,Exact-row-deduplicated tracks in this year,Curated hits subset; not all releases or listeners
+spotify_yearly.csv,rap_hiphop_trap_tag_rows,count,year,Source release-year field,Rows with at least one exact rap/hip-hop/trap genre token,Tags overlap; token logic is project-defined
+spotify_yearly.csv,rap_tag_share_percent,percent 0–100,year,Source release-year field,Tagged row count divided by all rows in that year,Not stream share or market share
+spotify_artist_appearances.csv,artist_credit_string,string,credited string,source release-year window,Raw credited artist string from track rows; appearances count rows,Collaborators are not split into person-level identities
+spotify_artist_appearances.csv,top_hits_rows,count,credited string,2000–2019,Number of rows with that exact artist credit string,Not streams, unique listeners, or artist-level chart rank
+spotify_genre_tag_rows.csv,genre_tag,string,tag token,2000–2019,One broad token from the source genre field; a row may contribute to multiple tokens,Counts overlap and do not sum to track total
+spotify_genre_tag_rows.csv,track_rows,count,tag token,2000–2019,Rows with token present at least once,No mutually exclusive primary genre
+spotify_genre_popularity.csv,track_rows_n,count,genre tag,2000–2019,Number of rows used in mean,Tracks with multiple tags enter multiple groups
+spotify_genre_popularity.csv,mean_dataset_popularity_score_0_100,mean score 0–100,genre tag,Source score capture time not documented,Arithmetic mean of source `popularity` values for tagged rows,Not historic chart popularity, streaming volume, or causal genre effect
+spotify_artist_period_top10.csv,period,5-year band,period,source release year,2000–04; 2005–09; 2010–14; 2015–19,Not individual-year rank
+spotify_artist_period_top10.csv,period_rank,ordinal,period plus rank,source release year,Rank within band by credited-string row count,Top ten only; ties broken alphabetically
+spotify_source_audit.csv,stage,string,stage,source preprocessing,Raw, deduplicated, and window-filtered row counts,Depends on supplied source copy and exact-row rule
+spotify_source_audit.csv,rows,count,stage,source preprocessing,Number of rows at each stage,Source copy is not bundled
+spotify_source_audit.csv,definition,string,stage,source preprocessing,Rule for each count,Descriptive transformation record
+opinion_genre_responses.csv,genre,string,genre,2023-04-28 to 2023-05-02,Survey genre as reported in the source,Only four genres displayed by the current page
+opinion_genre_responses.csv,response_category,string,genre and response category,survey field dates,Published response category,Values rounded and may not sum to 100
+opinion_genre_responses.csv,percent,percent,genre and response category,survey field dates,Published rounded estimate,Not exact counts or individual responses
+opinion_genre_responses.csv,population,string,survey wave,field dates,US adult citizens,Do not generalize to non-US populations
+opinion_genre_responses.csv,n,count,survey wave,field dates,Overall sample size,Subgroup sample sizes differ
+opinion_subgroups.csv,respondent_group,string,genre and subgroup,2023-04-28 to 2023-05-02,Published subgroup label,Group estimates do not characterize every group member
+opinion_subgroups.csv,percent,percent,genre and subgroup,field dates,Share saying “Hate it” in displayed subgroup,Small subgroup samples and sampling error
+opinion_subgroups.csv,n,count,genre and subgroup,field dates,Published subgroup sample size,Not an individual-level dataset
+opinion_context.csv,measure,string,source and year,source publication/field year,Separate Marist summary measure,Not suitable as a continuous time series with YouGov
+opinion_context.csv,value,numeric,measure,source publication/field year,Reported value,Metric can be a percent or rank; see unit field
+super_bowl_reach.csv,measure,string,event,2025-02-09,Reported event audience measure,Does not isolate a song's audience
+super_bowl_reach.csv,value,numeric,event,2025-02-09,Reported audience value,Verify underlying measurement source before final submission
+super_bowl_reach.csv,unit,string,event,2025-02-09,Unit attached to value,Reported as event reach not song views
+beef_timeline.csv,official_release_date,ISO date,event date,Official song release date,Selected sequence date; early online circulation noted separately,Selected tracks only; not every social-media event
+beef_timeline.csv,artist,string,artist credit,track release,Artist attributed to release,Project records artist name as listed
+beef_poll.csv,field_dates,string,poll wave,May 2024 field date,Poll field dates as reported,Two snapshots only
+beef_poll.csv,kendrick_said_ahead_percent,percent,artist response by wave,field period,Share saying Kendrick was ahead,Not a measure of quality or total support
+beef_poll.csv,drake_said_ahead_percent,percent,artist response by wave,field period,Share saying Drake was ahead,Not a measure of quality or total support

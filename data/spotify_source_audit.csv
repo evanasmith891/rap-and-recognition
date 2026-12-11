@@ -1,0 +1,5 @@
+stage,rows,definition
+source file,2000,All rows in the supplied CSV before filtering or deduplication
+exact full-row deduplication,1941,First instance retained for each identical complete row
+analysis window,1899,"Deduplicated rows where year is 2000 through 2019, inclusive"
+rap-related tag rows,741,"Window rows carrying rap, hip hop, hip-hop, or trap token"

@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211c18">
+  <meta name="description" content="An illustrated data story about rap, recognition, public opinion, and cultural memory from 1990 to today.">
+  <title>Rap & Recognition — A public notebook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/spotify_summaries.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the story</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Rap and Recognition home"><span class="mark">R<span>·</span>R</span><span>FIELD NOTES / 01</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Chapters <span aria-hidden="true">＋</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Chapters">
+      <a href="#recognition">01 / Recognition</a>
+      <a href="#grammy-simulation">01B / Scenario model</a>
+      <a href="#popularity">02 / Popularity & perception</a>
+      <a href="#beef">03 / Winners & losers</a>
+      <a href="#takeaways">Takeaways</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A public notebook · Grammy nomination window 1990—2025</p>
+        <h1>Rap is everywhere.<br><em>Who gets to call it great?</em></h1>
+        <p class="hero-deck">A look at the music that moved the culture, the awards that named the winners, and the audiences who still disagree about what rap means.</p>
+        <a class="scroll-cue" href="#opening">Start with the question <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Archive photograph of an early hip-hop park jam in New York">
+        <div class="hero-art-caption"><span>BRONX, NEW YORK</span><span>Culture before category</span></div>
+      </div>
+      <div class="hero-index"><span>01</span><span>DATA / MEMORY / MUSIC</span></div>
+    </section>
+
+    <section id="opening" class="opening section-wrap">
+      <div class="section-kicker"><span>THE QUESTION</span><span>01—03</span></div>
+      <div class="opening-grid">
+        <h2>Can a culture be<br>popular and still<br>be <em>underheard?</em></h2>
+        <div class="opening-copy">
+          <p>Hip-hop grew from Black and Latino communities in the Bronx in the 1970s, carrying music, dance, visual art, style, and new ways to tell a story. Rap became a major part of global pop culture. But chart success and cultural respect are not the same thing.</p>
+          <p>This project asks how Grammy Album of the Year recognition for rap-led albums compares with critics’ year-end leaders, curated hit-list presence, and selected U.S. opinion polls. These records describe recognition and reception; they cannot establish an album’s objective quality or explain why institutions make their choices.</p>
+          <div class="thesis-note"><span class="note-star">✳</span><p><strong>Working hypothesis</strong><br>Rap-led albums appear less often among Grammy AOTY nominees and winners than among annual critics’ chart leaders, while public attitudes remain mixed alongside visible hit-list presence.</p></div>
+        </div>
+      </div>
+      <figure class="photo-strip">
+        <img src="https://carnegie-hall.imgix.net/71c90b2c-9262-466e-a440-5471f3325c38/SmithsonianGman005-copy.jpg?auto=compress%2Cformat&fit=min&fm=jpg&q=80&rect=0%2C0%2C1920%2C1080" alt="An early New York park jam, with a DJ and crowd gathered outdoors" loading="lazy">
+        <figcaption><span>Hip-hop began as a community practice, not a record-store shelf.</span><a href="https://timeline.carnegiehall.org/genres/rap-hip-hop" target="_blank" rel="noreferrer">Photo and history: Carnegie Hall timeline ↗</a></figcaption>
+      </figure>
+    </section>
+
+    <section id="recognition" class="chapter chapter-dark">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>CHAPTER 01</span><span>RECOGNITION</span></div>
+        <div class="chapter-heading">
+          <div><p class="eyebrow">The main stage</p><h2>Who gets the<br><em>Album of the Year?</em></h2></div>
+          <p>Grammy nominations are one institutional record of recognition. We compare them with critic and listener ratings as a second lens, while keeping in view that each system measures a different kind of judgment.</p>
+        </div>
+        <div class="stat-row" id="grammy-stats" aria-label="Grammy Album of the Year summary"></div>
+        <div class="genre-comparison">
+          <div class="genre-comparison-heading"><p class="eyebrow">A genre-level baseline</p><h3>Nomination share and win conversion</h3><p>These rates describe nomination slots and nominees in the measured Grammy record. They are not the odds that any eligible album is nominated.</p></div>
+          <div id="genre-rate-grid" class="genre-rate-grid" aria-label="AOTY nomination slot share and win conversion for rap-led and all other albums"></div>
+          <p class="chart-note genre-limit-note">The project codes rap-led nominees and records every winner, but it does not code the other 186 nominee slots by genre or count all eligible albums. Pop, rock, country, R&amp;B, and other styles remain combined here. So genre-specific nomination probabilities for the average eligible album cannot be estimated from these files. The table below gives separate context from annual critic-rating leaders.</p>
+          <details class="genre-leader-details"><summary>See top styles among AOTY’s annual critic-rating leaders</summary><div class="leader-table-wrap"><table class="leader-table"><thead><tr><th scope="col">Broad style group</th><th scope="col">Leaders</th><th scope="col">Share of 36</th><th scope="col">Mean critic score</th></tr></thead><tbody id="genre-leader-summary"></tbody></table></div><p class="chart-note">These broad groups are this project’s descriptive coding of 36 annual highest-rated albums. They are not all albums in those genres or the Grammy nominee pool.</p></details>
+        </div>
+        <div class="chart-card chart-card-dark">
+          <div class="chart-title-row"><div><p class="eyebrow">Nominations by ceremony year</p><h3>Rap albums in the AOTY field</h3></div><span class="chart-tag">1990—2025</span></div>
+          <p class="chart-intro">Each column represents the number of AOTY nomination slots that year; the dark fill marks rap-led albums under this project’s strict coding. Gold marks the two rap-led AOTY wins in the series.</p>
+          <div id="aoty-chart" class="chart-frame"></div>
+          <div class="chart-legend"><span><i class="legend-all"></i>All nomination slots</span><span><i class="legend-rap"></i>Rap-led nominees</span><span><i class="legend-win"></i>Rap-led winner</span></div>
+          <p class="chart-note">The category expanded from 5 nominees to 8, then 10, then 8 again. A nomination share uses the category’s actual number of slots in that year. “Rap-led” is our coding of the album’s central style; boundary cases are discussed below. Download the <a href="data/aoty_category_slots.csv" download>slot schedule</a> and <a href="data/aoty_rap_nominations.csv" download>curated rap-led nominations</a>.</p>
+        </div>
+        <details class="leader-details aoty-award-details">
+          <summary>Show each Album of the Year winner and rap-led nominees by ceremony year</summary>
+          <p class="chart-note">Rap-led nominees are limited to the projects counted in our coding above; an em dash means none met that rule in the year. The award year is the ceremony year. <a href="data/aoty_ceremony_winners.csv" download>Download all winners</a>.</p>
+          <div class="leader-table-wrap"><table class="leader-table"><thead><tr><th scope="col">Ceremony year</th><th scope="col">Album of the Year winner</th><th scope="col">Rap-led nominee(s) in this project’s coding</th></tr></thead><tbody id="aoty-award-table-body"></tbody></table></div>
+        </details>
+        <div class="case-grid">
+          <article class="case-card case-feature">
+            <p class="eyebrow">A year that crystallizes the gap</p>
+            <h3><em>To Pimp a Butterfly</em><br>had the critics’ No. 1.</h3>
+            <p>Kendrick Lamar’s <em>To Pimp a Butterfly</em> was nominated for Album of the Year at the 2016 Grammys, where Taylor Swift’s <em>1989</em> won. The mismatch feels especially sharp beside later critical and listener rankings: Album of the Year’s <a href="https://www.albumoftheyear.org/ratings/6-highest-rated/2015/1/" target="_blank" rel="noreferrer">critic-rating chart</a> put <em>To Pimp a Butterfly</em> first for 2015, at 95/100 across 47 reviews; <a href="https://au.rollingstone.com/music/music-lists/best-albums-of-all-time-32520/" target="_blank" rel="noreferrer">Rolling Stone’s 2020 500 Greatest Albums list</a> ranked it No. 19, while <em>1989</em> ranked No. 393. <a href="https://www.nme.com/news/music/kendrick-lamars-to-pimp-a-butterfly-overtakes-radioheads-ok-computer-as-top-rated-album-on-rate-your-music-3391372" target="_blank" rel="noreferrer">Rate Your Music’s community chart</a> placed it No. 1 among all albums in February 2023.</p>
+            <div class="score-stamp"><strong>95</strong><span>/ 100<br>47 critic reviews</span></div>
+            <p class="small-muted"><em>1989</em> is itself a landmark pop album. The comparison shows how two ambitious albums could be valued differently by the Grammys and by later critics and listeners. These lists measure different communities, and none can settle artistic worth by itself.</p>
+          </article>
+          <article class="case-card case-list">
+            <p class="eyebrow">A record with a life beyond the charts</p>
+            <h3>Art that entered the public record.</h3>
+            <p><em>To Pimp a Butterfly</em> moves through Black history, identity, power, survival, and the pressure of public life, drawing on jazz, funk, spoken word, and hip-hop. “Alright” became one of the themes of Black Lives Matter; a <a href="https://news.harvard.edu/gazette/story/2020/07/hiphops-long-history-of-exposing-police-brutality/" target="_blank" rel="noreferrer">Harvard Gazette interview with Hiphop Archive director Marcyliena Morgan</a> describes the song’s place in that movement. The <a href="https://www.pulitzer.org/finalists/craig-jenkins-new-york-magazine" target="_blank" rel="noreferrer">Pulitzer Prize’s retrospective</a> also describes it as a defining protest song of the moment.</p>
+            <p>Three years later, Kendrick Lamar’s <em>DAMN.</em> became the first non-classical, non-jazz work to win the Pulitzer Prize for Music. That award was for <em>DAMN.</em>, not <em>To Pimp a Butterfly</em>; together, the works show how rap storytelling entered institutions that had rarely treated it as literature.</p>
+            <p class="case-note"><strong>Another gap:</strong> Kanye West’s <em>My Beautiful Dark Twisted Fantasy</em> led Album of the Year’s critic-rating chart for 2010 (91/100 across 47 reviews), yet received no Grammy Album of the Year nomination at the 2012 ceremony.</p>
+          </article>
+        </div>
+
+        <div class="critic-tool">
+          <div><p class="eyebrow">A cross-source comparison</p><h3>Critics’ chart leader, year by year</h3><p>Choose a release year to compare its Grammy Album of the Year winner at the next ceremony with the annual leader on Album of the Year’s highest-rated critic chart. The displayed score is AOTY’s 0–100 critic-review aggregate; the default chart ordering uses a separate weighted ranking that accounts for review count. This is distinct from AOTY’s publication year-end list aggregate.</p></div>
+          <div class="critic-controls"><label for="critic-year">Release year</label><select id="critic-year"></select><div id="critic-leader-display" class="critic-leader-display" aria-live="polite"></div></div>
+        </div>
+        <div class="critic-chart-panel"><div class="chart-title-row"><div><p class="eyebrow">AOTY · critic-rating chart</p><h3>Highest-rated leader per release year</h3></div><span class="chart-tag">1990—2025</span></div><p class="chart-intro">Column height shows the critic score; gold marks a hip-hop / rap-led leader. Review count and style are in each bar’s hover label and in the year selector. Snapshot checked December 6, 2026.</p><div id="critic-leader-chart" class="critic-leader-chart"></div><div class="chart-legend chart-legend-dark"><span><i class="legend-critic"></i>Other style</span><span><i class="legend-critic-rap"></i>Rap / hip-hop-led</span></div><p class="chart-note">The 36 release years include nine rap / hip-hop-led leaders (25%). Bar height is the displayed critic score out of 100; the annual leader is selected by AOTY’s highest-rated critic chart, whose default ordering uses a weighted ranking that adjusts for review count. The score and chart ordering are distinct from AOTY’s publication year-end list aggregate. AOTY’s <a href="https://www.albumoftheyear.org/changelog/" target="_blank" rel="noreferrer">changelog</a> describes the weighted critic-chart sort. Snapshot checked December 6, 2026. <a href="data/aoty_critic_chart_leaders.csv" download>Download all 36 checked leaders</a>.</p></div>
+        <details class="leader-details"><summary>Show every year’s album, critic score, and review count</summary><div class="leader-table-wrap"><table class="leader-table"><thead><tr><th scope="col">Release year</th><th scope="col">AOTY highest-rated critic-chart leader</th><th scope="col">Style</th><th scope="col">Score / reviews</th></tr></thead><tbody id="critic-leader-table-body"></tbody></table></div></details>
+        <p class="method-callout"><strong>How to read the comparison.</strong> Grammys reflect voters’ selections; AOTY’s critic scores summarize published reviews while its annual critic-chart ordering adjusts for review count; Rate Your Music reflects its user community. Each measures a different audience. The selected albums are documented comparisons, not an objective final ranking.</p>
+
+        <div class="quote-card">
+          <div class="quote-mark">“</div><blockquote>It sucks that whenever we, and I mean guys that look like me, do anything that’s genre-bending or anything, they always put it in a rap or “urban” category. And I don’t like that “urban” word. So when I hear that, I’m just like, “why can’t we just be in pop?” So, half of me feels like the rap nomination was a back-handed compliment.</blockquote>
+          <div class="quote-credit"><strong>Tyler, the Creator</strong><span>After winning Best Rap Album for <em>IGOR</em> at the 2020 Grammys</span><a href="https://musicfeeds.com.au/news/tyler-the-creator-calls-out-the-grammys-treatment-of-black-artists/" target="_blank" rel="noreferrer">Interview report ↗</a></div>
+          <p class="quote-context">A genre-specific category can recognize an artist while still narrowing the room their work is allowed to occupy. For genre-blending artists, it can feel like acknowledgment without the main-stage spotlight of Album of the Year.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="grammy-simulation" class="chapter chapter-dark simulation-chapter">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>CHAPTER 01 · SCENARIO MODEL</span><span>ILLUSTRATIVE MONTE CARLO</span></div>
+        <div class="chapter-heading">
+          <div><p class="eyebrow">What if the conditions differed?</p><h2>Recognition,<br><em>under assumptions.</em></h2></div>
+          <p>The award history shows who was nominated and who won. It does not show how many rap-led albums were eligible, or their odds at each stage. This scenario model varies those unknown conditions and compares the resulting counts with the observed 1990–2025 record.</p>
+        </div>
+        <div class="scenario-callout"><strong>Illustration, not an estimate of bias.</strong> The eligible-pool share and relative odds below are assumptions because the project has no complete eligible-album denominator or voting records. Change them to see how much the comparison depends on those assumptions.</div>
+        <div class="scenario-layout">
+          <form id="grammy-simulation-form" class="simulation-controls">
+            <p class="eyebrow">Set a hypothetical scenario</p>
+            <p class="control-help">The starting values are for illustration; no eligible-pool share has been measured here.</p>
+            <label for="simulation-eligible-share">Rap-led share of eligible albums <output id="simulation-eligible-share-output" for="simulation-eligible-share">20%</output></label>
+            <input id="simulation-eligible-share" name="eligibleShare" type="range" min="5" max="40" step="1" value="20">
+            <div class="range-labels"><span>5%</span><span>40%</span></div>
+
+            <label for="simulation-nomination-odds">Relative nomination odds <output id="simulation-nomination-odds-output" for="simulation-nomination-odds">1×</output></label>
+            <input id="simulation-nomination-odds" name="nominationOdds" type="range" min="0.25" max="4" step="0.25" value="1">
+            <div class="range-labels"><span>0.25×</span><span>4×</span></div>
+            <p class="control-help">A multiplier of 1 means equal nomination odds for rap-led and other eligible albums. Values below or above 1 lower or raise the assumed relative odds.</p>
+
+            <label for="simulation-win-odds">Relative win odds among nominees <output id="simulation-win-odds-output" for="simulation-win-odds">1×</output></label>
+            <input id="simulation-win-odds" name="winOdds" type="range" min="0.25" max="4" step="0.25" value="1">
+            <div class="range-labels"><span>0.25×</span><span>4×</span></div>
+            <p class="control-help">A multiplier of 1 means equal win odds per nominee; this applies after nominations, when one album wins each ceremony.</p>
+
+            <button class="simulation-run" type="submit">Run 10,000 scenarios</button>
+            <p class="simulation-seed">Fixed seed: 1592598566 · same inputs produce the same result.</p>
+          </form>
+
+          <div class="simulation-results">
+            <div id="simulation-summary" class="simulation-summary" aria-live="polite">Preparing the scenario model…</div>
+            <div class="simulation-chart-grid">
+              <div class="simulation-plot"><h3>Rap-led AOTY nominations</h3><p>Frequency across 10,000 simulations · denominator: 205 slots</p><div id="simulation-nomination-chart"></div></div>
+              <div class="simulation-plot"><h3>Rap-led AOTY wins</h3><p>Frequency across 10,000 simulations · denominator: 36 ceremonies</p><div id="simulation-win-chart"></div></div>
+            </div>
+            <div class="simulation-legend"><span><i></i>Simulated frequency</span><span><b></b>Observed count</span></div>
+            <p class="chart-note">The summary reports the central 95% scenario range for the selected assumptions. It is not a confidence interval for the real Grammy process. The vertical marker shows the observed project count.</p>
+          </div>
+        </div>
+        <details class="simulation-method">
+          <summary>How the model works, and what it leaves out</summary>
+          <div class="simulation-method-copy">
+            <p>The model uses the actual number of AOTY nomination slots in each of the 36 ceremonies from 1990 through 2025 (205 slots total). For each slot it draws a rap-led classification using the assumed eligible-pool share and nomination-odds multiplier. It then selects one winner per ceremony, applying the win-odds multiplier to rap-led nominees.</p>
+            <p>This is a deliberately simple approximation: slots are independent, album identities are not represented, and the simulation does not reproduce Grammy submissions, voting rounds, eligibility rules, committees, or voter behavior. The outputs answer “what could happen under these inputs?” They do not estimate the true eligible-pool share, prove discrimination, or identify why a historical result occurred.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="popularity" class="chapter chapter-paper">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>CHAPTER 02</span><span>POPULARITY &amp; PERCEPTION</span></div>
+        <div class="chapter-heading">
+          <div><p class="eyebrow">A moving target</p><h2>Popular with<br><em>whom?</em></h2></div>
+          <p>One curated hit list, a handful of artist and genre summaries, and selected U.S. polls reveal how reach and opinion can differ. These sources do not represent all music listening or every listener.</p>
+        </div>
+        <div class="spotify-grid">
+          <div class="chart-card chart-card-paper">
+            <div class="chart-title-row"><div><p class="eyebrow">Spotify Top Hits, 2000—2019</p><h3>Rap / hip-hop tags in the yearly hit list</h3></div><span id="spotify-overall-tag" class="chart-tag">39.0% overall</span></div>
+            <p class="chart-intro">Share of deduplicated listed tracks carrying at least one rap, hip hop, hip-hop, or trap genre token. One track may carry multiple tags.</p>
+            <div id="spotify-chart" class="chart-frame"></div>
+            <p class="chart-note"><span id="spotify-row-audit"></span> This curated Top Hits sample is not all Spotify listening or a complete history of popular music. The source includes years outside its named window; they are excluded here. Download the <a href="data/spotify_yearly.csv" download>year-by-year summary</a> and <a href="data/spotify_source_audit.csv" download>row-count audit</a>.</p>
+          </div>
+          <div class="chart-card chart-card-paper artist-card">
+            <div class="chart-title-row"><div><p class="eyebrow">Most repeated names</p><h3>Artists in the dataset</h3></div><span class="chart-tag">credit-string rows</span></div>
+            <p class="chart-intro">Artist names as credited in the source rows; collaborations are not split into individual people. These are appearances, not stream totals.</p>
+            <div id="artist-chart" class="artist-chart"></div>
+            <p class="chart-note"><span id="artist-tie-note"></span> Download the <a href="data/spotify_artist_appearances.csv" download>artist counts</a>.</p>
+            <h4 class="subchart-heading">Top credited names by five-year period</h4>
+            <div id="artist-period-chart" class="artist-period-grid"></div>
+            <p class="chart-note">Each column shows at least the five most repeated credited strings in that period, including ties at the cutoff; it does not track audience size. Download the <a href="data/spotify_artist_period_top10.csv" download>top-ten period leaders</a>.</p>
+          </div>
+          <div class="chart-card chart-card-paper genre-card">
+            <div class="chart-title-row"><div><p class="eyebrow">Genre tags across all tracks</p><h3>Tags describe styles,<br>not exclusive bins.</h3></div><span class="chart-tag">overlapping tags</span></div>
+            <div class="genre-comparison-grid">
+              <div><p class="chart-intro">Tracks carrying each broad tag. One track may count in several genres.</p><div id="genre-chart" class="artist-chart"></div><p class="chart-note">Hip-hop is the second most frequent tag in these rows, after pop. This is count of curated tracks, not total plays or audience size. Download all <a href="data/spotify_genre_tag_rows.csv" download>genre-tag counts</a>.</p></div>
+              <div><p class="chart-intro">Mean source popularity score by tag. Bars use a 0–100 scale; the mean and n appear at right.</p><div id="genre-score-chart" class="artist-chart"></div><p class="chart-note"><span id="genre-score-note"></span> The file does not document when these scores were captured, so this is not historical popularity or streams. Download the <a href="data/spotify_genre_popularity.csv" download>mean-score table</a>.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="opinion-section">
+          <div class="opinion-heading"><div><p class="eyebrow">YouGov · United States · 2023</p><h3>One genre. Five different answers.</h3></div><p>Asked how they feel about each genre, adults did not respond as one audience. Rap/hip-hop’s “love” and “like” responses sit beside a sizable “dislike” and “hate” share.</p></div>
+          <div class="chart-card chart-card-paper"><div id="opinion-chart" class="opinion-chart"></div><p class="chart-note">Percentages are rounded as published and may total 99% or 101%. Survey: 1,000 U.S. adult citizens, April 28–May 2, 2023; margin of error ±3.3 points. Download this <a href="data/opinion_genre_responses.csv" download>transcribed chart extract</a> or read the <a href="https://d3nkl3psvxxpe9.cloudfront.net/documents/Music_and_Music_Industry_poll_results.pdf" target="_blank" rel="noreferrer">poll results PDF ↗</a>.</p></div>
+          <div class="subgroup-grid">
+            <article class="subgroup-card"><span class="subgroup-label">WHITE RESPONDENTS</span><strong>27%</strong><p>said they “hate” rap/hip-hop.</p><div class="mini-meter"><i style="width:27%"></i></div><small>Survey subgroup: n=663</small></article>
+            <article class="subgroup-card subgroup-dark"><span class="subgroup-label">BLACK RESPONDENTS</span><strong>3%</strong><p>said they “hate” rap/hip-hop.</p><div class="mini-meter"><i style="width:3%"></i></div><small>Survey subgroup: n=114</small></article>
+            <article class="subgroup-copy"><p class="eyebrow">A divide inside the average</p><p>The overall result hides a sharp difference in this survey. These are subgroup estimates from samples of different sizes—not a description of every white or Black listener. <a href="data/opinion_subgroups.csv" download>Download subgroup values</a>.</p><p>Age splits too: YouGov found a positive net sentiment toward rap among adults under 45 and a negative one among adults 45 and older.</p></article>
+          </div>
+        </div>
+        <div class="history-poll">
+          <div><p class="eyebrow">The public story changes with the question</p><h3>Stigma has a history.<br>So does the music’s reach.</h3><p>A 2007 Marist report found 70% of respondents rarely or never listened to hip-hop/rap; 62% called it a bad influence. Its 2021 article also cited then-current industry data ranking hip-hop first in streaming. These are different measures, not one trend line. <a href="data/opinion_context.csv" download>Download the context values</a>.</p><a href="https://maristpoll.marist.edu/rock-rap-how-public-opinion-has-changed/" target="_blank" rel="noreferrer">Marist poll coverage ↗</a></div>
+          <div class="history-stats"><div><strong>70%</strong><span>rarely / never listened<br>Marist, 2007</span></div><div><strong>62%</strong><span>said hip-hop was a<br>bad influence, 2007</span></div><div class="history-arrow" aria-hidden="true">→</div><div><strong>#1</strong><span>streaming genre in<br>Marist’s 2021 summary</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beef" class="chapter chapter-rust">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>CHAPTER 03</span><span>RAP: WINNERS &amp; LOSERS</span></div>
+        <div class="chapter-heading">
+          <div><p class="eyebrow">A public contest</p><h2>When the audience<br><em>keeps score.</em></h2></div>
+          <p>Rap beef is part of the genre’s competition tradition: artists test writing, timing, nerve, and claims to the top in public. A diss track is a performance; these data cannot tell us what artists privately feel. The 2024 Kendrick Lamar–Drake battle made the audience’s role as judge especially visible.</p>
+        </div>
+        <div class="beef-intro-grid">
+          <figure class="artist-photo"><img src="https://assets.teenvogue.com/photos/58f6a2947dab98476d6984e9/master/w_2014%2Ch_2014%2Cc_limit/tout.jpg" alt="Kendrick Lamar performing onstage" loading="lazy"><figcaption>Kendrick Lamar · Photo: <a href="https://www.teenvogue.com/story/kendrick-lamar-damn-review" target="_blank" rel="noreferrer">Teen Vogue ↗</a></figcaption></figure>
+          <div class="beef-intro-copy"><p class="eyebrow">April 19 — May 5, 2024</p><h3>Eight releases.<br>One contest in public.</h3><p>The timeline follows the exchange from Drake’s “Push Ups” through “The Heart Part 6.” The chart below links each release to the two moments when YouGov asked hip-hop fans who was ahead; the line between those polls is an illustration, not a new measurement.</p><p class="small-note">“Push Ups” circulated online before its official April 19 release; the timeline marks the official release.</p></div>
+          <figure class="artist-photo"><img src="https://patch.com/img/cdn20/shutterstock/24966732/20231113/105734/styles/patch_image/public/shutterstock-editorial-8511083l___13104454075.jpg" alt="Drake at a live event" loading="lazy"><figcaption>Drake · Photo: <a href="https://patch.com/new-york/malverne-lynbrook/drake-takes-2024-tour-ubs-arena-march" target="_blank" rel="noreferrer">Patch / Shutterstock Editorial ↗</a></figcaption></figure>
+        </div>
+        <div class="timeline-shell">
+          <div class="timeline-top"><div><p class="eyebrow">Select a track</p><h3>The sequence</h3></div><div class="timeline-instructions">Use arrow keys or choose a release; the poll tracker moves with it.</div></div>
+          <div class="timeline-track" id="timeline-track" role="tablist" aria-label="Diss track release timeline"></div>
+          <div class="timeline-detail" id="timeline-detail" role="tabpanel" aria-live="polite"></div>
+          <p class="chart-note">Dates and sequence cross-checked against <a href="https://www.cbsnews.com/news/drake-kendrick-diss-tracks-timeline-of-their-beef-the-heart-part-6-secret-daughter-meet-the-grahams/" target="_blank" rel="noreferrer">CBS News’ timeline ↗</a> and <a href="https://www.pbs.org/newshour/arts/what-to-know-about-the-feud-between-kendrick-lamar-and-drake" target="_blank" rel="noreferrer">PBS NewsHour’s explainer ↗</a>. Download this <a href="data/beef_timeline.csv" download>release timeline</a>.</p>
+        </div>
+        <div class="poll-evidence">
+          <div class="poll-explain"><p class="eyebrow">A poll can capture the moment</p><h3>The audience<br>kept score.</h3><p>In YouGov’s final wave, 33% of hip-hop fans said Kendrick was winning and 21% said Drake. Listeners also rated Lamar’s “Meet the Grahams” favorably: 61% of hip-hop fans who had heard it said they liked it. That is strong public support, not a unanimous verdict or a direct measure of artistic quality.</p><p class="small-note">Drake remains a major hitmaker. These figures describe opinion about this battle, not either artist’s full career or private relationship.</p><a href="https://yougov.com/en-us/articles/49420-final-poll-did-kendrick-lamar-or-drake-win-the-great-rap-war-of-2024" target="_blank" rel="noreferrer">YouGov poll and methodology ↗</a></div>
+          <div class="chart-card chart-card-paper poll-card"><p class="eyebrow">Share of hip-hop fans who said each artist was ahead</p><p id="beef-chart-status" class="beef-chart-status" aria-live="polite"></p><div id="beef-chart" class="beef-chart"></div><div class="beef-legend"><span><i class="beef-legend-kendrick"></i>Kendrick Lamar</span><span><i class="beef-legend-drake"></i>Drake</span></div><p class="chart-note">Wave 1: May 1–2, just after “Euphoria” (26% Kendrick, 18% Drake). Wave 2: May 10–14, after the rapid release sequence (33%, 21%). Between them, the moving values are a simple visual interpolation; no poll was conducted after each song. The second wave surveyed 2,334 U.S. adults, including 981 hip-hop fans. Download the <a href="data/beef_poll.csv" download>poll snapshots</a>.</p><p class="chart-note">YouGov found that 66% of hip-hop fans who had heard “Not Like Us” liked it and 61% liked “Meet the Grahams.” Pitchfork readers ranked those songs No. 4 and No. 43, respectively, in their 2024 songs poll. During May 3–9, Luminate measured 73.7 million U.S. on-demand streams for “Not Like Us” and 43.5 million for Drake’s “Family Matters.” “Not Like Us” later reached No. 1 on the Billboard Hot 100 and finished 2024 as the year’s No. 6 song. <a href="https://pitchfork.com/features/lists-and-guides/2024-readers-poll-results/" target="_blank" rel="noreferrer">Pitchfork readers’ poll ↗</a> · <a href="https://www.washingtonpost.com/style/2024/05/14/kendrick-lamar-drake-diss-not-like-us-billboard-hot-100/" target="_blank" rel="noreferrer">Washington Post, citing Luminate ↗</a> · <a href="https://apnews.com/article/drake-kendrick-lamar-feud-timeline-0f9acb354f9041bbb0e5279dea718fff" target="_blank" rel="noreferrer">AP year-end chart summary ↗</a></p></div>
+        </div>
+        <div class="halftime-card">
+          <div class="halftime-image" role="img" aria-label="Kendrick Lamar and dancers performing during the Super Bowl LIX halftime show"><span>SUPER BOWL LIX</span><span>NEW ORLEANS · 2025</span><span class="image-credit">STILL: KENDRICK LAMAR / YOUTUBE</span></div>
+          <div class="halftime-copy"><p class="eyebrow">From contest to shared stage</p><h3>“Not Like Us”<br>reached the halftime stage.</h3><p>Kendrick performed “Not Like Us” during the Super Bowl LIX halftime show. The show averaged <strong>133.5 million viewers</strong> across television and digital platforms, according to the NFL’s Nielsen-based report.</p><p class="small-note">That number describes the halftime audience as a whole—not the audience for one song. It set a record at the time and is a measure of reach, not agreement.</p><a href="https://www.nfl.com/videos/kendrick-lamar-s-full-apple-music-super-bowl-halftime-show" target="_blank" rel="noreferrer">Watch the official performance ↗</a> <span class="divider-dot">·</span> <a href="https://www.nfl.com/news/super-bowl-lix-averages-record-audience-of-127-7-million-viewers" target="_blank" rel="noreferrer">NFL audience report ↗</a> · <a href="data/super_bowl_reach.csv" download>Download event metric</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="takeaways" class="chapter chapter-paper takeaways">
+      <div class="section-wrap">
+        <div class="section-kicker"><span>THE THROUGH-LINE</span><span>01—03</span></div>
+        <div class="takeaways-heading"><p class="eyebrow">What the evidence adds up to</p><h2>Popularity is a beginning.<br><em>Recognition is still contested.</em></h2><p>Across awards, charts, polling, and a high-profile rap battle, these selected sources show different forms of reach and recognition. The comparison suggests questions worth asking; it cannot identify a single cause or represent every listener.</p></div>
+        <div class="takeaways-grid">
+          <article class="takeaway-card"><span>01 / RECOGNITION</span><h3>Rap earns fewer AOTY slots.</h3><p>Rap-led albums received 19 of 205 Grammy Album of the Year nomination slots in the measured 1990–2025 window and won twice in those 36 ceremonies. They led 9 of the 36 annual AOTY critic-rating charts. The gaps are visible even when the measures and audiences differ.</p></article>
+          <article class="takeaway-card"><span>02 / REACH &amp; PERCEPTION</span><h3>Visibility doesn’t mean universal acceptance.</h3><p>Hip-hop tags appeared on 39.0% of deduplicated tracks in this curated Top Hits sample. YouGov respondents reported both approval and dislike, with subgroup differences in this poll. Neither source represents all listening or all public opinion.</p></article>
+          <article class="takeaway-card"><span>03 / COMPETITION</span><h3>Skill can make a contest a cultural event.</h3><p>During Kendrick Lamar and Drake’s exchange, poll answers, track approval, streams, and chart performance moved together toward Kendrick. The measures support a clear public edge in this battle; they cannot score either artist’s whole career or tell us what they privately feel.</p></article>
+        </div>
+        <div class="legacy-bridge">
+          <div class="legacy-lineage">
+            <p class="eyebrow">A wider lineage</p>
+            <h3>Every generation reshapes the sound.</h3>
+            <p>Black artists have transformed American music across generations. Miles Davis, Aretha Franklin, Stevie Wonder, Michael Jackson, and Whitney Houston remain landmark figures. OutKast and Kendrick Lamar build on that history while pushing rap into new creative territory.</p>
+            <p>Taylor Swift and Kendrick Lamar are both enormously popular. Popularity, though, does not settle how an era’s music will be remembered—or whether its artists receive equal space in the story.</p>
+          </div>
+          <div class="legacy-evidence">
+            <span>WHAT THESE CHAPTERS SHOW</span>
+            <p>Rap is a defining sound of this era, with broad visibility and artistic ambition. The Grammy counts, selected critical rankings, divided survey answers, and cultural examples suggest that visibility and recognition do not always align. The polls document negative attitudes in particular groups and moments; they do not establish one universal public view or prove why recognition differs.</p>
+          </div>
+        </div>
+        <p class="closing-thought">Let the pages of history be written with more room for this genre defining our day with artists that are being listened to by billions, but often not actually being heard.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="wordmark" href="#top"><span class="mark">R<span>·</span>R</span><span>FIELD NOTES / 01</span></a><p>A data story about recognition, taste, and the meaning listeners make together.</p><a class="back-top" href="#top">Back to top ↑</a></div>
+    <details class="sources" open>
+      <summary>Sources, notes &amp; method</summary>
+      <div class="source-grid">
+        <div><h3>Project records</h3><ul>
+          <li><a href="README.md">Run instructions and method notes</a></li>
+          <li><a href="docs/SYSTEM_REPORT.md">System report</a></li>
+          <li><a href="docs/SYSTEM_CHARTER.md">System charter</a></li>
+          <li><a href="docs/ARTIFACT_REGISTRY.csv">Artifact registry</a></li>
+          <li><a href="docs/EVIDENCE_LEDGER.csv">Evidence ledger</a></li>
+          <li><a href="docs/DATA_DICTIONARY.csv">Data dictionary</a></li>
+          <li><a href="OPEN_ITEMS.md">Open items for course review</a></li>
+        </ul></div>
+        <div><h3>Recognition</h3><ul>
+          <li><a href="https://en.wikipedia.org/wiki/Grammy_Award_for_Album_of_the_Year" target="_blank" rel="noreferrer">Grammy Award for Album of the Year — nomination and winner history</a></li>
+          <li><a href="https://www.grammy.com/awards/58th-annual-grammy-awards/" target="_blank" rel="noreferrer">Recording Academy: 2016 Album of the Year winner and nominees</a></li>
+          <li><a href="https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list/" target="_blank" rel="noreferrer">Recording Academy: 2026 winners and nominees</a></li>
+          <li><a href="https://www.albumoftheyear.org/ratings/6-highest-rated/2015/1/" target="_blank" rel="noreferrer">Album of the Year — highest-rated albums of 2015</a></li>
+          <li><a href="https://www.albumoftheyear.org/ratings/6-highest-rated/2010/1/" target="_blank" rel="noreferrer">Album of the Year — highest-rated critic chart for 2010</a></li>
+          <li><a href="https://www.grammy.com/awards/54th-annual-grammy-awards/" target="_blank" rel="noreferrer">Recording Academy: 2012 Grammy winners and nominees</a></li>
+          <li><a href="https://rateyourmusic.com/charts/top/album/all-time/" target="_blank" rel="noreferrer">Rate Your Music — current all-time user chart</a></li>
+          <li><a href="https://au.rollingstone.com/music/music-lists/best-albums-of-all-time-32520/" target="_blank" rel="noreferrer">Rolling Stone: 500 Greatest Albums of All Time</a></li>
+          <li><a href="https://au.rollingstone.com/music/music-features/kendrick-lamar-to-pimp-a-butterfly-500-greatest-albums-17330/" target="_blank" rel="noreferrer">Rolling Stone: making of <em>To Pimp a Butterfly</em></a></li>
+          <li><a href="https://www.nme.com/news/music/kendrick-lamars-to-pimp-a-butterfly-overtakes-radioheads-ok-computer-as-top-rated-album-on-rate-your-music-3391372" target="_blank" rel="noreferrer">NME report on the 2023 Rate Your Music all-time chart</a></li>
+          <li><a href="https://www.pulitzer.org/winners/kendrick-lamar" target="_blank" rel="noreferrer">Pulitzer Prize — Kendrick Lamar, 2018</a></li>
+          <li><a href="https://www.pulitzer.org/finalists/craig-jenkins-new-york-magazine" target="_blank" rel="noreferrer">Pulitzer retrospective on “Alright” and 2015 protests</a></li>
+          <li><a href="https://news.harvard.edu/gazette/story/2020/07/hiphops-long-history-of-exposing-police-brutality/" target="_blank" rel="noreferrer">Harvard Gazette: hip-hop, Kendrick Lamar, and Black Lives Matter</a></li>
+          <li><a href="https://musicfeeds.com.au/news/tyler-the-creator-calls-out-the-grammys-treatment-of-black-artists/" target="_blank" rel="noreferrer">Tyler, the Creator interview report</a></li>
+        </ul></div>
+        <div><h3>Popularity &amp; opinion</h3><ul>
+          <li><a href="https://www.kaggle.com/code/varunsaikanuri/spotify-data-visualization/notebook" target="_blank" rel="noreferrer">Kaggle notebook: Spotify data visualization</a></li>
+          <li><a href="https://www.kaggle.com/datasets/paradisejoy/top-hits-spotify-from-20002019" target="_blank" rel="noreferrer">Kaggle dataset: Top Hits Spotify from 2000–2019</a></li>
+          <li><a href="https://huggingface.co/datasets/osanseviero/top-hits-spotify/blob/main/songs_normalize.csv" target="_blank" rel="noreferrer">Public mirror of the cleaned Spotify CSV</a></li>
+          <li><a href="https://yougov.com/en-us/articles/45699-americans-opinions-different-music-genres-poll" target="_blank" rel="noreferrer">YouGov: Americans’ opinions of different music genres</a></li>
+          <li><a href="https://d3nkl3psvxxpe9.cloudfront.net/documents/Music_and_Music_Industry_poll_results.pdf" target="_blank" rel="noreferrer">YouGov music and music industry poll tables (PDF)</a></li>
+          <li><a href="https://maristpoll.marist.edu/rock-rap-how-public-opinion-has-changed/" target="_blank" rel="noreferrer">Marist Poll: Rock &amp; Rap and public opinion</a></li>
+        </ul></div>
+        <div><h3>Culture &amp; the battle</h3><ul>
+          <li><a href="https://nmaahc.si.edu/explore/initiatives/hip-hop-revolutions" target="_blank" rel="noreferrer">Smithsonian NMAAHC: Hip-Hop Revolutions</a></li>
+          <li><a href="https://timeline.carnegiehall.org/genres/rap-hip-hop" target="_blank" rel="noreferrer">Carnegie Hall: Rap / Hip-Hop timeline</a></li>
+          <li><a href="https://www.cbsnews.com/news/drake-kendrick-diss-tracks-timeline-of-their-beef-the-heart-part-6-secret-daughter-meet-the-grahams/" target="_blank" rel="noreferrer">CBS News: release timeline</a></li>
+          <li><a href="https://yougov.com/en-us/articles/49420-final-poll-did-kendrick-lamar-or-drake-win-the-great-rap-war-of-2024" target="_blank" rel="noreferrer">YouGov: who did fans think won?</a></li>
+          <li><a href="https://pitchfork.com/features/lists-and-guides/2024-readers-poll-results/" target="_blank" rel="noreferrer">Pitchfork readers’ 2024 favorite songs poll</a></li>
+          <li><a href="https://www.washingtonpost.com/style/2024/05/14/kendrick-lamar-drake-diss-not-like-us-billboard-hot-100/" target="_blank" rel="noreferrer">Washington Post: streaming and chart performance during the battle</a></li>
+          <li><a href="https://apnews.com/article/drake-kendrick-lamar-feud-timeline-0f9acb354f9041bbb0e5279dea718fff" target="_blank" rel="noreferrer">AP: battle timeline and year-end chart performance</a></li>
+          <li><a href="https://www.nfl.com/videos/kendrick-lamar-s-full-apple-music-super-bowl-halftime-show" target="_blank" rel="noreferrer">NFL: Super Bowl LIX halftime performance</a></li>
+        </ul></div>
+        <div><h3>What the data is—and isn’t</h3><p>The Grammy chart counts strict rap-led AOTY nominees out of all category slots from 1990 through 2025; it is our coding, not an official genre classification. Grammy category sizes changed over time. The 2026 winner is shown only as context for the 2025 critics’ leader; 2026 nominations are excluded.</p><p>The Spotify sample has 1,899 exact-row-deduplicated tracks from 2000–2019. Genre tags overlap; artist rows are source credit strings; the source popularity field has no capture date documented here. The course instructor reports approving redistribution for this class project; the raw CSV is not currently bundled, and the Kaggle source remains cited in the provenance record.</p><p>YouGov results are rounded survey estimates. Marist and YouGov questions differ, so their values are context, not a continuous trend. The battle poll has two snapshots; the selected-track marker between them is illustrative interpolation, not a measurement.</p><p>Critic and user rankings reflect their contributing audiences. The critic comparison records 36 AOTY highest-rated critic-chart leaders for 1990–2025; the focused <em>To Pimp a Butterfly</em> example adds dated RYM and Rolling Stone rankings.</p></div>
+      </div>
+    </details>
+    <div class="footer-bottom"><span>Made for inquiry, not a final ranking.</span><span>Grammy nomination analysis: 1990–2025; 2026 winner shown as context.</span></div>
+  </footer>
+</body>
+</html>

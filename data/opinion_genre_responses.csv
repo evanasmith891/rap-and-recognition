@@ -1,0 +1,21 @@
+genre,response_category,percent,field_start,field_end,population,n,margin_of_error_percent
+Rap / hip-hop,Love it,23,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Rap / hip-hop,Like it,28,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Rap / hip-hop,Dislike it,21,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Rap / hip-hop,Hate it,21,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Rap / hip-hop,Not sure,8,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Pop,Love it,27,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Pop,Like it,48,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Pop,Dislike it,13,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Pop,Hate it,4,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Pop,Not sure,7,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Classic rock,Love it,43,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Classic rock,Like it,39,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Classic rock,Dislike it,10,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Classic rock,Hate it,3,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Classic rock,Not sure,6,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Country,Love it,28,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Country,Like it,41,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Country,Dislike it,15,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Country,Hate it,9,2023-04-28,2023-05-02,US adult citizens,1000,3.3
+Country,Not sure,7,2023-04-28,2023-05-02,US adult citizens,1000,3.3
